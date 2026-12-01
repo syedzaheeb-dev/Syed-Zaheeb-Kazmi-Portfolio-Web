@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a0b">
+  <meta name="description"
+    content="Syed Zaheeb Kazmi — Full-Stack Developer focused on Python, FastAPI, PostgreSQL and interactive web experiences.">
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <title>Syed Zaheeb Kazmi — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="grain"></div>
+  <div class="progress-line" id="progressLine"></div>
+
+  <header class="topbar">
+    <a class="identity" href="#home" aria-label="Go to home">
+      <span class="identity-symbol">Z<span>/</span></span>
+      <span class="identity-copy">SYED ZAHEEB KAZMI<small>FULL-STACK DEVELOPER</small></span>
+    </a>
+    <nav id="navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#stack">Tech stack</a>
+      <a href="#work">My work</a>
+      <a href="#journey">Roadmap</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="topbar-right">
+      <span class="availability"><i></i> OPEN TO OPPORTUNITIES</span>
+      <button class="menu-button" id="menuButton" aria-label="Toggle navigation"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-left">
+        <div class="eyebrow"><span>PORTFOLIO</span><b>✳</b><span>2026</span></div>
+        <p class="hero-pretitle">HELLO, I'M ZAHEEB —</p>
+        <h1>I turn ideas<br>into <em>working</em><br>web experiences<span class="acid">.</span></h1>
+        <p class="hero-description">A full-stack developer from Karachi, Pakistan. I build backend systems with Python
+          and FastAPI, structure data with PostgreSQL, and bring applications to life with JavaScript and the web.</p>
+        <div class="hero-cta">
+          <a class="btn btn-acid" href="#work">Explore my work <span>↘</span></a>
+          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+        <div class="hero-bottomline">
+          <span><b>01+</b> YEAR OF CODING</span>
+          <span class="vline"></span>
+          <span><b>KARACHI</b> PAKISTAN</span>
+          <span class="vline"></span>
+          <span><b>HSC</b> COMPUTER SCIENCE</span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="scene-label label-top"><span class="pulse"></span> REAL-TIME 3D ENVIRONMENT</div>
+        <canvas id="heroScene" aria-label="Interactive Three.js abstract 3D scene"></canvas>
+        <div class="scene-hud hud-left"><small>CORE SYSTEM</small><strong>ZA / 001</strong><span>BUILDING &
+            LEARNING</span></div>
+        <div class="scene-hud hud-right"><small>PRIMARY STACK</small><strong>PY · API · DB</strong><span>BACKEND
+            FOCUSED</span></div>
+        <div class="scene-bottom"><span>DRAG / MOVE TO INTERACT</span><span>THREE.JS OBJECT STUDY — 01</span></div>
+      </div>
+      <a href="#about" class="scroll-down"><span></span> SCROLL TO DISCOVER</a>
+      <div class="hero-index">01 <i></i> 06</div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>BUILD WITH PURPOSE</span><b>✳</b><span>THINK IN SYSTEMS</span><b>✳</b><span>LEARN BY
+          BUILDING</span><b>✳</b><span>BUILD WITH PURPOSE</span><b>✳</b><span>THINK IN SYSTEMS</span><b>✳</b><span>LEARN
+          BY BUILDING</span><b>✳</b>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-head">
+        <span class="section-number">01 / ABOUT ME</span>
+        <span class="section-rule"></span>
+        <span class="section-aside">A LITTLE INTRODUCTION</span>
+      </div>
+      <div class="about-layout">
+        <div class="about-heading">
+          <h2>Not just writing code.<br><em>Understanding how<br>things work.</em></h2>
+          <div class="about-stamp"><span>BASED IN</span><strong>Karachi<br>Pakistan</strong><i>↗</i></div>
+        </div>
+        <div class="about-copy">
+          <p class="lead">I'm <strong>Syed Zaheeb Kazmi</strong> — an aspiring full-stack developer with over a year of
+            hands-on coding experience.</p>
+          <p>My journey started with learning the fundamentals of web development and Python. Over time, I moved deeper
+            into backend engineering: building APIs, designing database models, handling authentication, and connecting
+            frontend interfaces to backend services.</p>
+          <p>I like understanding the complete flow of an application — from what a user clicks on the screen to how the
+            request is validated, processed, stored, and returned by the server.</p>
+          <div class="about-details">
+            <div><small>EDUCATION</small><strong>HSC — Computer Science</strong></div>
+            <div><small>EXPERIENCE</small><strong>1+ Year Coding</strong></div>
+            <div><small>LOCATION</small><strong>Malir, Karachi, Pakistan</strong></div>
+            <div><small>CURRENT FOCUS</small><strong>Backend & Full-Stack Development</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section stack-section" id="stack">
+      <div class="section-head">
+        <span class="section-number">02 / TECHNICAL TOOLKIT</span>
+        <span class="section-rule"></span>
+        <span class="section-aside">TOOLS I BUILD WITH</span>
+      </div>
+      <div class="stack-intro">
+        <h2>My stack, <em>layer by layer.</em></h2>
+        <p>Different tools for different parts of the product — organised by how they fit into the development process.
+        </p>
+      </div>
+
+      <div class="stack-grid">
+        <article class="stack-card stack-wide">
+          <div class="stack-card-top"><span>01 / LANGUAGES & FRAMEWORKS</span><span class="stack-glyph">⌘</span></div>
+          <h3>Building the<br><em>application.</em></h3>
+          <p>Languages and frameworks used to write application logic, APIs and browser experiences.</p>
+          <div class="tech-pills">
+            <span class="tech-pill featured">Python</span><span class="tech-pill featured">FastAPI</span><span
+              class="tech-pill">Pydantic</span><span class="tech-pill">JavaScript</span><span
+              class="tech-pill">HTML5</span><span class="tech-pill">CSS3</span><span class="tech-pill">Three.js</span>
+          </div>
+          <div class="card-decoration code-decoration">def build_ideas():<br>&nbsp;&nbsp;return "working software"</div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-card-top"><span>02 / DATABASE & ORM</span><span class="stack-glyph">▦</span></div>
+          <h3>Structuring<br><em>the data.</em></h3>
+          <p>Relational data, models, queries and controlled schema changes.</p>
+          <div class="tech-pills"><span class="tech-pill featured">PostgreSQL</span><span
+              class="tech-pill">SQLAlchemy</span><span class="tech-pill">Alembic</span></div>
+          <div class="mini-schema"><i></i><i></i><i></i><b></b></div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-card-top"><span>03 / API DEVELOPMENT</span><span class="stack-glyph">⇄</span></div>
+          <h3>Connecting<br><em>the systems.</em></h3>
+          <p>Designing endpoints and handling communication between frontend and backend.</p>
+          <div class="tech-pills"><span class="tech-pill">REST APIs</span><span class="tech-pill">CRUD</span><span
+              class="tech-pill">API Integration</span><span class="tech-pill">HTTP</span></div>
+          <div class="api-flow"><span>CLIENT</span><i>→</i><span>API</span><i>→</i><span>DB</span></div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-card-top"><span>04 / SECURITY & ARCHITECTURE</span><span class="stack-glyph">⬡</span></div>
+          <h3>Protecting<br><em>the platform.</em></h3>
+          <p>Identity, access control and separation of tenant data.</p>
+          <div class="tech-pills"><span class="tech-pill">JWT</span><span class="tech-pill">Authentication</span><span
+              class="tech-pill">Authorization</span><span class="tech-pill">Data Isolation</span><span
+              class="tech-pill">Multi-Tenancy</span></div>
+        </article>
+
+        <article class="stack-card">
+          <div class="stack-card-top"><span>05 / DATA & FRONTEND CONCEPTS</span><span class="stack-glyph">◫</span></div>
+          <h3>Making it<br><em>usable.</em></h3>
+          <p>Core concepts that help turn data and logic into useful interfaces.</p>
+          <div class="tech-pills"><span class="tech-pill">Data Modeling</span><span class="tech-pill">Schema
+              Validation</span><span class="tech-pill">DOM Manipulation</span><span class="tech-pill">Responsive
+              UI</span><span class="tech-pill">Interactive UI</span><span class="tech-pill">Local Storage</span><span
+              class="tech-pill">Session Storage</span></div>
+        </article>
+
+        <article class="stack-card stack-short">
+          <div class="stack-card-top"><span>06 / DEVELOPER TOOLS</span><span class="stack-glyph">⌁</span></div>
+          <h3>Working<br><em>with versioning.</em></h3>
+          <p>Tracking changes and maintaining code history.</p>
+          <div class="tech-pills"><span class="tech-pill featured">Git</span><span
+              class="tech-pill featured">GitHub</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="section work-section" id="work">
+      <div class="section-head">
+        <span class="section-number">03 / WHAT I'VE BUILT</span>
+        <span class="section-rule"></span>
+        <span class="section-aside">PROJECTS & PRACTICAL WORK</span>
+      </div>
+      <div class="work-heading">
+        <h2>Ideas turned into<br><em>real applications.</em></h2>
+        <span class="work-count">SELECTED PROJECTS <b>02</b></span>
+      </div>
+
+      <article class="feature-project">
+        <div class="project-visual sales-visual">
+          <div class="visual-topline"><span>PROJECT / 001</span><span>SALES MANAGEMENT</span></div>
+          <div class="dashboard-window">
+            <div class="dash-nav"><b>Sales<span>.</span></b><small>OVERVIEW</small><i></i></div>
+            <div class="dash-body">
+              <div class="dash-welcome"><span>Dashboard overview</span><b>↗</b></div>
+              <div class="dash-metrics">
+                <div><small>TOTAL SALES</small><b>•••••</b><i>+ Monthly records</i></div>
+                <div><small>RECORDS</small><b>•••</b><i>Organised data</i></div>
+                <div><small>ACCOUNT</small><b>••••</b><i>Protected access</i></div>
+              </div>
+              <div class="dash-chart">
+                <div class="chart-label">SALES ACTIVITY</div><svg viewBox="0 0 500 120" preserveAspectRatio="none">
+                  <path d="M0 94 C45 82 55 90 90 65 S150 79 185 52 S245 65 280 42 S340 58 370 27 S440 39 500 8"
+                    fill="none" stroke="#a8e477" stroke-width="3" />
+                  <path
+                    d="M0 94 C45 82 55 90 90 65 S150 79 185 52 S245 65 280 42 S340 58 370 27 S440 39 500 8 L500 120 L0 120Z"
+                    fill="url(#chartFill)" opacity=".18" />
+                  <defs>
+                    <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
+                      <stop stop-color="#a8e477" />
+                      <stop offset="1" stop-color="#a8e477" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="visual-footer"><span>FASTAPI / POSTGRESQL / JS</span><span>LIVE PROJECT ↗</span></div>
+        </div>
+        <div class="project-description">
+          <div class="project-meta"><span>FULL-STACK WEB APPLICATION</span><span>01 / 02</span></div>
+          <h3>Sales Record<br><em>Management System</em></h3>
+          <p>A web application built to manage sales records through a structured backend and a browser-based interface.
+            The project helped me work across the complete application flow — from user authentication and API requests
+            to database models and record management.</p>
+          <div class="project-points">
+            <div><b>01</b><span>Backend API development with FastAPI</span></div>
+            <div><b>02</b><span>Data validation using Pydantic</span></div>
+            <div><b>03</b><span>PostgreSQL database with SQLAlchemy models</span></div>
+            <div><b>04</b><span>Authentication and user-specific record access</span></div>
+          </div>
+          <div class="project-tech">
+            <span>PYTHON</span><span>FASTAPI</span><span>PYDANTIC</span><span>POSTGRESQL</span><span>SQLALCHEMY</span><span>JAVASCRIPT</span>
+          </div>
+          <a class="project-action" href="https://sales-record-management.onrender.com/" target="_blank"
+            rel="noopener noreferrer">OPEN LIVE PROJECT <span>↗</span></a>
+        </div>
+      </article>
+
+      <div class="current-work-heading">
+        <div><span class="live-tag"><i></i> CURRENTLY IN DEVELOPMENT</span>
+          <h2>What I'm working<br><em>on right now.</em></h2>
+        </div>
+        <span class="work-count">PROJECT / 002</span>
+      </div>
+
+      <article class="current-project">
+        <div class="current-project-top">
+          <div><span class="project-label">E-COMMERCE / WHOLESALE PLATFORM</span>
+            <h3>Nayaab <em>Resellers</em></h3>
+          </div>
+          <div class="nayaab-mark">N<span>.</span></div>
+        </div>
+        <p class="current-lead">A wholesale e-commerce platform focused on pre-owned caps and beanies, designed to
+          present curated bundles to international buyers, starting with the US market.</p>
+        <div class="nayaab-grid">
+          <div class="nayaab-feature">
+            <span class="feature-index">01 / PRODUCT CATALOGUE</span>
+            <h4>Bundle-based listings</h4>
+            <p>Products are organised into wholesale bundles, including representative listings and exact bundles. The
+              catalogue covers categories such as camo caps, Y2K caps, branded beanies and pro-sports headwear.</p>
+          </div>
+          <div class="nayaab-feature">
+            <span class="feature-index">02 / PRICING & SHIPPING</span>
+            <h4>Backend-controlled pricing</h4>
+            <p>Shipping-inclusive prices are calculated by the backend. The frontend is designed to display the
+              backend's final bundle price and total instead of recreating shipping calculations in the browser.</p>
+          </div>
+          <div class="nayaab-feature">
+            <span class="feature-index">03 / CUSTOMER FLOW</span>
+            <h4>Cart & checkout experience</h4>
+            <p>Customer flows include account access, adding and removing bundles, representative bundle quantity
+              handling, exact-bundle rules and a checkout flow connected to backend order data.</p>
+          </div>
+          <div class="nayaab-feature">
+            <span class="feature-index">04 / ADMIN & DATA</span>
+            <h4>Structured management</h4>
+            <p>Backend APIs support product and category data, orders, authentication and shipping-related information,
+              with PostgreSQL models and Alembic-managed schema migrations.</p>
+          </div>
+        </div>
+        <div class="current-stack">
+          <span>PROJECT STACK</span>
+          <div class="project-tech">
+            <span>PYTHON</span><span>FASTAPI</span><span>PYDANTIC</span><span>POSTGRESQL</span><span>SQLALCHEMY</span><span>ALEMBIC</span><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span>
+          </div>
+        </div>
+        <div class="current-project-bottom"><span>IN PROGRESS — ACTIVE DEVELOPMENT</span><span>FROM API DESIGN TO
+            CUSTOMER EXPERIENCE</span></div>
+      </article>
+    </section>
+
+    <!-- WORK WITH UNITYALGO -->
+    <section class="section unity-section" id="unityalgo">
+      <div class="section-head">
+        <span class="section-number">04 / COMPANY SPOTLIGHT</span>
+        <span class="section-rule"></span>
+        <span class="section-aside">WORK WITH UNITYALGO</span>
+      </div>
+      <div class="unity-layout">
+        <div class="unity-main">
+          <div class="unity-logo"><span class="unity-symbol">U<span>.</span></span><span>UNITYALGO<small>SOFTWARE
+                ENGINEERING</small></span></div>
+          <h2>Interested in building<br>with <em>UnityAlgo.</em></h2>
+          <p class="unity-intro">UnityAlgo is a software engineering and digital transformation company based in
+            Karachi, Pakistan. Its work focuses on helping businesses build and modernise software systems.</p>
+          <a class="btn btn-acid" href="https://unityalgo.com/" target="_blank" rel="noopener noreferrer">Visit
+            unityalgo.com <span>↗</span></a>
+        </div>
+        <div class="unity-details">
+          <div class="unity-detail">
+            <span>01 / WHAT THEY DO</span>
+            <h3>Software for real business problems.</h3>
+            <p>UnityAlgo describes its work across tailored software development, web applications, ERP solutions and
+              digital transformation.</p>
+          </div>
+          <div class="unity-detail">
+            <span>02 / AREAS OF WORK</span>
+            <h3>From web apps to enterprise systems.</h3>
+            <p>Its public website highlights custom software, APIs, automation, AI, ERPNext implementations, cloud and
+              DevOps, and mobile development.</p>
+          </div>
+          <div class="unity-detail">
+            <span>03 / PRODUCT</span>
+            <h3>AlgoSuite — connected business management.</h3>
+            <p>UnityAlgo is developing AlgoSuite, a business platform intended to connect areas such as sales, stock,
+              procurement, accounting, CRM and operations.</p>
+          </div>
+          <div class="unity-detail">
+            <span>04 / MY INTEREST</span>
+            <h3>Learn, contribute and grow.</h3>
+            <p>I’m interested in opportunities to work with a software team, strengthen my engineering practices and
+              contribute to real-world applications while continuing to grow as a developer.</p>
+          </div>
+          <div class="unity-links"><a href="https://unityalgo.com/about-us" target="_blank"
+              rel="noopener noreferrer">ABOUT UNITYALGO ↗</a><a href="https://unityalgo.com/products/algosuite"
+              target="_blank" rel="noopener noreferrer">EXPLORE ALGOSUITE ↗</a></div>
+        </div>
+      </div>
+      <p class="source-note">Company information summarised from UnityAlgo's public website. This section describes my
+        interest in the company and does not imply employment or affiliation.</p>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section roadmap-section" id="journey">
+      <div class="section-head">
+        <span class="section-number">05 / WHAT'S NEXT</span>
+        <span class="section-rule"></span>
+        <span class="section-aside">MY LEARNING ROADMAP</span>
+      </div>
+      <div class="roadmap-layout">
+        <div>
+          <h2>Still learning.<br><em>Always building.</em></h2>
+          <p class="roadmap-intro">I want to keep improving my frontend skills and become more comfortable building
+            complete, modern web applications.</p>
+        </div>
+        <div class="roadmap-list">
+          <div class="roadmap-item completed"><span class="roadmap-state">CURRENT FOUNDATION</span>
+            <div>
+              <h3>HTML, CSS & JavaScript</h3>
+              <p>Building responsive interfaces, working with the DOM, browser storage and asynchronous API requests.
+              </p>
+            </div><b>01</b>
+          </div>
+          <div class="roadmap-item next"><span class="roadmap-state">NEXT STEP</span>
+            <div>
+              <h3>React</h3>
+              <p>Learn component-based UI development, state, props, hooks and reusable frontend architecture.</p>
+            </div><b>02</b>
+          </div>
+          <div class="roadmap-item"><span class="roadmap-state">AFTER REACT</span>
+            <div>
+              <h3>Next.js</h3>
+              <p>Move towards full-stack React applications, routing, rendering strategies and production-ready web
+                experiences.</p>
+            </div><b>03</b>
+          </div>
+          <div class="roadmap-item"><span class="roadmap-state">ONGOING</span>
+            <div>
+              <h3>Stronger engineering fundamentals</h3>
+              <p>Keep improving backend architecture, database design, security, testing and deployment through
+                practical projects.</p>
+            </div><b>04</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="section-head">
+        <span class="section-number">06 / GET IN TOUCH</span>
+        <span class="section-rule"></span>
+        <span class="section-aside">OPEN TO CONVERSATIONS</span>
+      </div>
+      <div class="contact-layout">
+        <div><span class="contact-overline">HAVE AN IDEA OR AN OPPORTUNITY?</span>
+          <h2>Let's make<br><em>something useful.</em></h2>
+          <p>For development opportunities, collaborations or a conversation about software, feel free to reach out.</p>
+          <a class="btn btn-acid" href="mailto:syedzaheeb.kazmi@gmail.com">Email me <span>↗</span></a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-entry"><small>EMAIL</small><a
+              href="mailto:syedzaheeb.kazmi@gmail.com">syedzaheeb.kazmi@gmail.com</a><button
+              data-copy="syedzaheeb.kazmi@gmail.com">COPY</button></div>
+          <div class="contact-entry"><small>PHONE</small><a href="tel:03700662556">03700662556</a><button
+              data-copy="03700662556">COPY</button></div>
+          <div class="contact-entry"><small>LOCATION</small><span>Malir, Karachi, Pakistan</span></div>
+          <div class="contact-entry"><small>PROJECT</small><a href="https://sales-record-management.onrender.com/"
+              target="_blank" rel="noopener noreferrer">Sales Record Management ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-logo" href="#home">Z<span>/</span></a>
+    <p>Designed with intent. Built with curiosity.</p>
+    <span>© <b id="year"></b> SYED ZAHEEB KAZMI</span>
+    <a href="#home" class="to-top">BACK TO TOP ↑</a>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
